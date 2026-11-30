@@ -1,0 +1,13 @@
+{
+  "emails": [
+    "apostlemicheal24@gmail.com",
+    "admin@ionsupacalc.com",
+    "ionsupacalc@gmail.com",
+    "ionsupacalc24@gmail.com"
+  ],
+  "name": "Iwuala Onyedikachukwu Micheal",
+  "role": "superadmin",
+  "passwordSalt": "818496dea7ab90f901a1c395ebc138cd",
+  "passwordHash": "54c3e95e25d958b6f1e057cb9fde8705123ea7c6be9615676778da3776e8b0185e5b20b80d909dd484333e70dd54c3c3d9cb1e06750ae92b7e74f66a898122fc",
+  "sessionSecret": "c388835dedd5f1ead4ff1d3b4d719c5dd173f9fec317695aa3033973fafe47f0"
+}
